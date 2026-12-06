@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Custom CNN,0.994,0.9896,0.9965,0.9931,0.9998
